@@ -1,0 +1,15 @@
+# secrets (keep motionbot.env.example)
+.motionbot.env
+*.env
+!motionbot.env.example
+
+# runtime output
+*.log
+*.out
+*.mp4
+*.jpg
+
+# python
+__pycache__/
+*.pyc
+.venv/
